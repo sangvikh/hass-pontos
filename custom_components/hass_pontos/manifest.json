@@ -1,6 +1,10 @@
 {
 	"domain": "hass_pontos",
 	"name": "Hansgrohe Pontos",
+	"categories": [
+    "water.meters_leak_detection",
+    "water.water_treatment"
+	],
 	"codeowners": [
 		"@sangvikh"
 	],
